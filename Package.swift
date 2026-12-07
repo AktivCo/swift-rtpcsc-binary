@@ -14,6 +14,6 @@ let package = Package(
             targets: ["RtPcsc"]),
     ],
     targets: [
-        .binaryTarget(name: "RtPcsc", url: "https://repo.rutoken.ru/repository/xcframework/releases/pcsc-ios/pcsc-ios-3b6aaba4d449bc4ff3bdafbeb996704b47be5e1e.zip", checksum: "ba81d1cf4ba3e77c4fd06abf565eaa3373a59892cfa441ba74dc196769e21b3d")
+        .binaryTarget(name: "RtPcsc", url: "https://repo.rutoken.ru/repository/xcframework/releases/pcsc-ios/pcsc-ios-6489fbb9c8139f2abbc1de8ed9346434c17a21fb.zip", checksum: "a614f09e5e99264915efeb618729f3000bd2788202be6682ad3f503a1bb11d5b")
     ]
 )
